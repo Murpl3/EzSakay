@@ -1,0 +1,46 @@
+╔═══════════════════════════════════════════════════════════╗
+║         EZ-SAKAY - QUICK START FOR PRESENTATION          ║
+╚═══════════════════════════════════════════════════════════╝
+
+📋 STEP 1: START BACKEND
+─────────────────────────────────────────────────────────────
+1. Open Terminal/Command Prompt
+2. cd backend
+3. python main.py
+   (or double-click: start_server.bat on Windows)
+
+✅ Look for: "Network URL: http://192.168.x.x:8000"
+✅ Test: Open http://localhost:8000 in browser
+
+
+📱 STEP 2: START APP
+─────────────────────────────────────────────────────────────
+1. Open NEW Terminal/Command Prompt
+2. cd (to project root)
+3. npm start
+   (or npx expo start)
+
+✅ Scan QR code with Expo Go app
+✅ Make sure phone is on SAME WiFi network
+
+
+🔧 IF CONNECTION FAILS:
+─────────────────────────────────────────────────────────────
+1. Check backend is running (see Step 1)
+2. Check IP address in config.js matches Network URL
+3. Check phone and computer on same WiFi
+4. Check Windows Firewall allows port 8000
+
+
+📞 CURRENT SETUP:
+─────────────────────────────────────────────────────────────
+Backend URL: http://192.168.41.109:8000
+(Already configured in config.js)
+
+If IP changes, update config.js with new IP!
+
+
+╔═══════════════════════════════════════════════════════════╗
+║  Need help? Check: START_PRESENTATION.md                ║
+╚═══════════════════════════════════════════════════════════╝
+
